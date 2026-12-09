@@ -264,23 +264,23 @@
 				<QA question="How can I cite this work?">
 					For general purposes, feel free to refer to this work as Dekker, M.M. (2023) The Carbon
 					Budget Explorer. [Online]. Available: https://www.carbonbudgetexplorer.eu. <br />
-					<br /> For scientific purposes, you can refer to the
+					<br /> For scientific purposes, you can refer to
 					<a
-						href="https://doi.org/10.21203/rs.3.rs-5023350/v1"
+						href="https://www.nature.com/articles/s41558-025-02361-7"
 						target="_blank"
-						rel="noopener noreferrer">preprint</a
+						rel="noopener noreferrer">Dekker et al. (2025)</a
 					>
-					of this work. It is currently under review.
+					.
 				</QA>
 				<QA question="Will the data and code be publicly available?">
 					All data can be downloaded <a
 						href="https://doi.org/10.5281/zenodo.12188104"
 						target="_blank">from Zenodo</a
-					>, including more recent developments. Version 0.4.2 is used in the current release of the
+					>, including more recent developments. Version 1.0 is used in the current release of the
 					Carbon Budget Explorer. The Python code for the computations can be found
 					on
 					<a href="https://doi.org/10.5281/zenodo.13640303" target="_blank">Zenodo</a> or
-					<a href="https://github.com/imagepbl/EffortSharing/tree/v1.0.0" target="_blank">GitHub</a
+					<a href="https://github.com/imagepbl/effort-sharing/tree/v1.0.0" target="_blank">GitHub</a
 					>.
 				</QA>
 				<QA question="What future updates are expected?">
