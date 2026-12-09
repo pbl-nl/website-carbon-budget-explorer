@@ -53,7 +53,7 @@
 	<div class="card-body">
 		<div>
 			<h2 class="not-prose card-title">Global settings</h2>
-			<p class="italic">How many emissions we have left is determined by:</p>
+			<p class="italic">The remaining emissions are determined by:</p>
 			<div class="block">
 				Limit global warming to (&deg;C)
 				<span
@@ -97,7 +97,7 @@
 					name="nonCO2red"
 				/>
 			</div>
-			<p><i>How do we spend these emissions over time is determined by:</i></p>
+			<p><i>The allocation of these emissions over time is determined by:</i></p>
 			<div class="block">
 				End-of-century negative emissions
 				<span
